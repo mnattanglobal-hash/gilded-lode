@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GildedLode — AI-first growth engine for B2B</title>
+<meta name="description" content="GildedLode is an AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls. Agency-grade delivery, software-grade margins." />
+<meta name="theme-color" content="#14140F" />
+<link rel="canonical" href="https://mnattanglobal-hash.github.io/gilded-lode/" />
+<link rel="alternate" hreflang="en" href="https://mnattanglobal-hash.github.io/gilded-lode/?lang=en" />
+<link rel="alternate" hreflang="pt-BR" href="https://mnattanglobal-hash.github.io/gilded-lode/?lang=pt" />
+<link rel="alternate" hreflang="x-default" href="https://mnattanglobal-hash.github.io/gilded-lode/" />
+<link rel="icon" type="image/png" href="assets/gildedlode-favicon.png" />
+<link rel="apple-touch-icon" href="assets/gildedlode-favicon.png" />
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="GildedLode" />
+<meta property="og:title" content="GildedLode — Mine the gold. Magnetize the market." />
+<meta property="og:description" content="An AI-first growth engine that turns the expertise buried in your business into a market that pulls." />
+<meta property="og:url" content="https://mnattanglobal-hash.github.io/gilded-lode/" />
+<meta property="og:image" content="https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="GildedLode — Mine the gold. Magnetize the market." />
+<meta name="twitter:description" content="An AI-first growth engine that turns expertise into demand that pulls." />
+<meta name="twitter:image" content="https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-og.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "GildedLode",
+  "url": "https://mnattanglobal-hash.github.io/gilded-lode/",
+  "logo": "https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-emblem-dark.png",
+  "description": "AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls.",
+  "slogan": "Mine the gold. Magnetize the market.",
+  "sameAs": []
+}
+</script>
+
+<style>
+  :root{
+    --graphite:#14140F;
+    --black:#0B0B0C;
+    --gold:#C9A227;
+    --champagne:#E8D08B;
+    --ink:#FAF7EF;
+    --bronze:#8A6B1F;
+    --hair:#2A2A22;
+    --muted:#B6AF9C;
+    --maxw:1120px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--graphite);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  /* grain + vignette atmosphere */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(120% 80% at 78% -10%, rgba(201,162,39,.16), transparent 55%),
+      radial-gradient(90% 60% at 8% 110%, rgba(138,107,31,.12), transparent 60%),
+      var(--graphite);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .wrap{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--champagne);color:var(--black)}
+  :focus-visible{outline:2px solid var(--champagne);outline-offset:3px;border-radius:3px}
+
+  .skip{position:absolute;left:-9999px;top:0;background:var(--champagne);color:var(--black);padding:10px 16px;z-index:100;border-radius:0 0 8px 0}
+  .skip:focus{left:0}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);
+    background:linear-gradient(180deg,rgba(11,11,12,.82),rgba(11,11,12,.35));
+    border-bottom:1px solid var(--hair)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;letter-spacing:.01em}
+  .brand__emblem{height:30px;width:auto;display:block}
+  .brand__word{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:.005em}
+  .brand__word b{color:var(--champagne);font-weight:600}
+  .nav__links{display:flex;align-items:center;gap:28px}
+  .nav__links a{font-size:14px;color:var(--muted);transition:color .25s var(--ease)}
+  .nav__links a:hover{color:var(--ink)}
+  .lang{display:inline-flex;border:1px solid var(--hair);border-radius:999px;overflow:hidden}
+  .lang button{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.06em;
+    background:transparent;color:var(--muted);border:0;padding:7px 12px;cursor:pointer;transition:.25s var(--ease)}
+  .lang button[aria-pressed="true"]{background:var(--champagne);color:var(--black)}
+  .nav__cta{display:none}
+  @media(min-width:760px){.nav__cta{display:inline-flex}}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;
+    padding:14px 22px;border-radius:999px;cursor:pointer;transition:.3s var(--ease);border:1px solid transparent}
+  .btn--gold{background:linear-gradient(180deg,var(--champagne),var(--gold));color:#1b1606;
+    box-shadow:0 0 0 1px rgba(232,208,139,.35), 0 14px 40px -16px rgba(201,162,39,.7)}
+  .btn--gold:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(232,208,139,.6),0 20px 50px -16px rgba(201,162,39,.85)}
+  .btn--ghost{border-color:var(--hair);color:var(--ink)}
+  .btn--ghost:hover{border-color:var(--champagne);color:var(--champagne)}
+  .btn--sm{padding:10px 18px;font-size:14px}
+
+  /* ---------- vein divider ---------- */
+  .vein{height:1px;border:0;margin:0;background:
+    linear-gradient(90deg,transparent,var(--bronze) 18%,var(--champagne) 50%,var(--bronze) 82%,transparent);
+    opacity:.5}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:clamp(70px,12vw,140px) 0 clamp(60px,9vw,110px)}
+  .hero__grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:center}
+  @media(min-width:940px){.hero__grid{grid-template-columns:1.15fr .85fr;gap:64px}}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--champagne);margin-bottom:26px}
+  .kicker::before{content:"";width:26px;height:1px;background:var(--gold)}
+  h1{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.015em;
+    font-size:clamp(40px,7vw,76px)}
+  h1 .gleam{background:linear-gradient(92deg,var(--champagne),var(--gold) 55%,var(--champagne));
+    -webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+  .lede{margin-top:26px;font-size:clamp(17px,2.1vw,20px);color:var(--muted);max-width:34em}
+  .hero__cta{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px}
+  .hero__meta{margin-top:30px;font-size:13.5px;color:var(--muted);display:flex;gap:22px;flex-wrap:wrap}
+  .hero__meta span{display:inline-flex;align-items:center;gap:8px}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+
+  /* CSS emblem (fallback + motif) */
+  .stone{position:relative;width:min(86%,360px);margin:0 auto;aspect-ratio:1;display:grid;place-items:center}
+  .stone__img{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 80px rgba(201,162,39,.28))}
+  .stone__css{position:relative;width:74%;aspect-ratio:1;transform:rotate(45deg);
+    background:
+      linear-gradient(135deg,#1d1c15,#0c0c09 70%);
+    border:1px solid #34301f;border-radius:14px;
+    box-shadow:inset 0 0 60px rgba(0,0,0,.7), 0 40px 90px -30px rgba(0,0,0,.8), 0 0 90px -20px rgba(201,162,39,.25)}
+  .stone__css::before{content:"";position:absolute;inset:0;border-radius:14px;
+    background:linear-gradient(90deg,transparent 46%,var(--champagne) 49.5%,var(--gold) 50.5%,transparent 54%);
+    opacity:.9;mix-blend-mode:screen;filter:drop-shadow(0 0 14px rgba(232,208,139,.7))}
+  .stone__css::after{content:"";position:absolute;inset:14% 46% 14% 46%;
+    background:linear-gradient(180deg,var(--champagne),var(--gold));border-radius:6px;
+    box-shadow:0 0 26px 4px rgba(232,208,139,.55);animation:seam 5.5s var(--ease) infinite}
+  @keyframes seam{0%,100%{opacity:.55}50%{opacity:1}}
+
+  /* ---------- sections ---------- */
+  section{position:relative;padding:clamp(64px,9vw,108px) 0}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4.4vw,46px);line-height:1.08;letter-spacing:-.01em}
+  .section__intro{max-width:42em;color:var(--muted);margin-top:18px;font-size:18px}
+
+  .cards{display:grid;gap:18px;margin-top:48px;grid-template-columns:1fr}
+  @media(min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{border:1px solid var(--hair);border-radius:16px;padding:30px 26px;background:
+    linear-gradient(180deg,rgba(255,255,255,.018),rgba(255,255,255,0));transition:.35s var(--ease);position:relative;overflow:hidden}
+  .card:hover{border-color:rgba(232,208,139,.45);transform:translateY(-4px)}
+  .card__k{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--gold);margin-bottom:14px}
+  .card h3{font-family:var(--serif);font-weight:500;font-size:22px;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15.5px}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;gap:0;margin-top:48px;border-top:1px solid var(--hair)}
+  .step{display:grid;grid-template-columns:auto 1fr;gap:26px;padding:30px 0;border-bottom:1px solid var(--hair);align-items:start}
+  @media(min-width:760px){.step{grid-template-columns:120px 1fr 1.1fr;align-items:baseline;gap:40px}}
+  .step__n{font-family:var(--serif);font-size:clamp(34px,5vw,52px);color:transparent;
+    -webkit-text-stroke:1px var(--bronze);line-height:1}
+  .step h3{font-family:var(--serif);font-weight:500;font-size:24px}
+  .step p{color:var(--muted);font-size:16px}
+  .step:hover .step__n{-webkit-text-stroke:1px var(--champagne);color:rgba(232,208,139,.06)}
+
+  /* problem list */
+  .problems{display:grid;gap:18px;margin-top:44px;grid-template-columns:1fr}
+  @media(min-width:720px){.problems{grid-template-columns:repeat(3,1fr)}}
+  .problem{padding-left:20px;border-left:2px solid var(--bronze)}
+  .problem h3{font-family:var(--serif);font-weight:500;font-size:19px;margin-bottom:8px;color:var(--ink)}
+  .problem p{color:var(--muted);font-size:15px}
+
+  /* statement / origin */
+  .statement{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.6vw,38px);line-height:1.28;
+    letter-spacing:-.01em;max-width:20ch}
+  .origin__grid{display:grid;gap:40px;grid-template-columns:1fr}
+  @media(min-width:860px){.origin__grid{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}}
+  .origin p{color:var(--muted);margin-top:16px;font-size:17px}
+  .origin p:first-of-type{margin-top:0}
+  .origin strong{color:var(--ink);font-weight:600}
+
+  /* engine band */
+  .band{border:1px solid var(--hair);border-radius:22px;padding:clamp(32px,5vw,60px);
+    background:linear-gradient(160deg,rgba(201,162,39,.07),rgba(11,11,12,.2));position:relative;overflow:hidden}
+  .band::after{content:"";position:absolute;top:-1px;left:8%;right:8%;height:1px;
+    background:linear-gradient(90deg,transparent,var(--champagne),transparent);opacity:.6}
+  .band .statement{margin:0 0 8px}
+  .band__note{color:var(--gold);font-size:14px;letter-spacing:.04em;margin-top:18px}
+
+  /* cta */
+  .cta{text-align:center}
+  .cta h2{max-width:16ch;margin:0 auto}
+  .cta .lede{margin:20px auto 0;color:var(--muted);max-width:40ch}
+  .cta__row{margin-top:36px;display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+
+  /* footer */
+  footer{border-top:1px solid var(--hair);padding:48px 0 60px;position:relative;z-index:1}
+  .foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+  .foot__brand{font-family:var(--serif);font-size:20px;font-weight:600}
+  .foot__brand b{color:var(--champagne);font-weight:600}
+  .foot small{color:var(--muted);font-size:13px;display:block;margin-top:6px}
+  .foot__tag{color:var(--gold);font-family:var(--serif);font-style:italic;font-size:16px}
+
+  /* reveal animation */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+<a href="#main" class="skip" data-i18n="skip">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#main" aria-label="GildedLode home">
+      <img class="brand__emblem" src="assets/gildedlode-emblem-transparent.png" alt="" onerror="this.style.display='none'" />
+      <span class="brand__word">Gilded<b>Lode</b></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#pillars" data-i18n="nav.pillars">What you get</a>
+      <a href="#origin" data-i18n="nav.origin">The lode</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+      <a href="#contact" class="btn btn--gold btn--sm nav__cta" data-i18n="nav.cta">Book a strike session</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="reveal">
+        <span class="kicker" data-i18n="hero.kicker">AI-first growth engine · B2B</span>
+        <h1><span data-i18n="hero.h1a">Mine the gold.</span><br /><span class="gleam" data-i18n="hero.h1b">Magnetize the market.</span></h1>
+        <p class="lede" data-i18n="hero.lede">We turn the expertise buried in your business into a market that comes to you — sharp positioning, a content-and-funnel engine, and demand that compounds.</p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--gold" data-i18n="hero.cta1">Book a strike session</a>
+          <a href="#how" class="btn btn--ghost" data-i18n="hero.cta2">See how it works</a>
+        </div>
+        <div class="hero__meta">
+          <span><i class="dot"></i><span data-i18n="hero.meta1">Agency delivery</span></span>
+          <span><i class="dot"></i><span data-i18n="hero.meta2">Software margins</span></span>
+          <span><i class="dot"></i><span data-i18n="hero.meta3">Skin in the result</span></span>
+        </div>
+      </div>
+      <div class="reveal" aria-hidden="true">
+        <div class="stone">
+          <img class="stone__img" src="assets/gildedlode-emblem-transparent.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
+          <div class="stone__css" style="display:none"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="vein" />
+
+  <!-- PROBLEM -->
+  <section id="problem">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="problem.eyebrow">The vein no one is mining</p>
+      <h2 class="reveal" data-i18n="problem.h2">Your best thinking never reaches the market.</h2>
+      <div class="problems">
+        <div class="problem reveal">
+          <h3 data-i18n="problem.1t">Trapped expertise</h3>
+          <p data-i18n="problem.1d">The insight that makes you the obvious choice is stuck in your head and old decks — invisible to buyers.</p>
+        </div>
+        <div class="problem reveal">
+          <h3 data-i18n="problem.2t">Random acts of marketing</h3>
+          <p data-i18n="problem.2d">Content with no position and no compounding. Effort that evaporates instead of stacking.</p>
+        </div>
+        <div class="problem reveal">
+          <h3 data-i18n="problem.3t">Agencies that bill hours</h3>
+          <p data-i18n="problem.3d">They sand down your message, own nothing, and leave when the retainer ends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE BAND -->
+  <section id="engine">
+    <div class="wrap">
+      <div class="band reveal">
+        <p class="eyebrow" data-i18n="engine.eyebrow">The engine</p>
+        <p class="statement" data-i18n="engine.statement">We install the growth engine your authority deserves.</p>
+        <p class="section__intro" data-i18n="engine.intro">Positioning, narrative, a content-and-funnel system, and distribution — produced at agency quality and machine speed, run on AI behind the scenes.</p>
+        <p class="band__note" data-i18n="engine.note">Agency-grade delivery. Software-grade margins. A partner on the hook for the result.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="how.eyebrow">How it works</p>
+      <h2 class="reveal" data-i18n="how.h2">Mine. Gild. Pull.</h2>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__n">01</div>
+          <h3 data-i18n="how.1t">Mine</h3>
+          <p data-i18n="how.1d">We extract the raw vein — your expertise, proof, and customer truth — through founder interviews, research, and your own data.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step__n">02</div>
+          <h3 data-i18n="how.2t">Gild</h3>
+          <p data-i18n="how.2d">We refine it into sharp positioning, narrative, offers, and a content-and-funnel system — agency quality, machine speed.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step__n">03</div>
+          <h3 data-i18n="how.3t">Pull</h3>
+          <p data-i18n="how.3d">We deploy the engine that magnetizes demand — distribution, capture, conversion — compounding month over month.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="vein" />
+
+  <!-- PILLARS -->
+  <section id="pillars">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="pillars.eyebrow">What you get</p>
+      <h2 class="reveal" data-i18n="pillars.h2">Demand that pulls. Authority that sticks.</h2>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card__k">Au · 01</div>
+          <h3 data-i18n="pillars.1t">Magnetism</h3>
+          <p data-i18n="pillars.1d">An always-on content and distribution engine that turns your point of view into inbound gravity — demand that pulls instead of chasing.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__k">Au · 02</div>
+          <h3 data-i18n="pillars.2t">Authority</h3>
+          <p data-i18n="pillars.2d">Positioning and proof, systematized into assets that make you the obvious choice and let you own the category.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__k">Au · 03</div>
+          <h3 data-i18n="pillars.3t">Partnership</h3>
+          <p data-i18n="pillars.3d">A growth engine you co-own — operating system, dashboards, and a team on the hook for the result, not the hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGIN -->
+  <section id="origin">
+    <div class="wrap origin">
+      <div class="origin__grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="origin.eyebrow">The lode</p>
+          <p class="statement" data-i18n="origin.statement">A lode is a rich vein of gold running through raw rock.</p>
+        </div>
+        <div class="reveal">
+          <p data-i18n="origin.p1">Every serious business sits on a lode — a vein of expertise, proof, and point of view buried in the founder's head, scattered docs, and wins nobody packaged.</p>
+          <p data-i18n="origin.p2"><strong>Gilded</strong> means made golden; refined into something precious. <strong>Lode</strong> is that rich vein — and the root of <em>lodestar</em> and <em>lodestone</em>, the magnet that points the way.</p>
+          <p data-i18n="origin.p3">We strike the vein, gild it into a market-ready asset, and magnetize it into demand. <strong>Value and magnetism — that's the whole idea.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="cta">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="cta.eyebrow">Strike the vein</p>
+      <h2 class="reveal" data-i18n="cta.h2">There's gold in your business. Let's mine it.</h2>
+      <p class="lede reveal" data-i18n="cta.lede">A 20-minute strike session: we find the vein worth mining and show you what the engine would pull.</p>
+      <div class="cta__row reveal">
+        <a href="mailto:hello@gildedlode.com?subject=Strike%20session" class="btn btn--gold" data-i18n="cta.btn">Book a strike session</a>
+        <a href="mailto:hello@gildedlode.com" class="btn btn--ghost">hello@gildedlode.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="foot__brand">Gilded<b>Lode</b></div>
+      <small data-i18n="foot.rights">© 2026 GildedLode · AI-first growth engine for B2B</small>
+    </div>
+    <div class="foot__tag" data-i18n="foot.tag">Mine the gold. Magnetize the market.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const DICT = {
+    en:{
+      "skip":"Skip to content",
+      "nav.how":"How it works","nav.pillars":"What you get","nav.origin":"The lode","nav.cta":"Book a strike session",
+      "hero.kicker":"AI-first growth engine · B2B",
+      "hero.h1a":"Mine the gold.","hero.h1b":"Magnetize the market.",
+      "hero.lede":"We turn the expertise buried in your business into a market that comes to you — sharp positioning, a content-and-funnel engine, and demand that compounds.",
+      "hero.cta1":"Book a strike session","hero.cta2":"See how it works",
+      "hero.meta1":"Agency delivery","hero.meta2":"Software margins","hero.meta3":"Skin in the result",
+      "problem.eyebrow":"The vein no one is mining",
+      "problem.h2":"Your best thinking never reaches the market.",
+      "problem.1t":"Trapped expertise","problem.1d":"The insight that makes you the obvious choice is stuck in your head and old decks — invisible to buyers.",
+      "problem.2t":"Random acts of marketing","problem.2d":"Content with no position and no compounding. Effort that evaporates instead of stacking.",
+      "problem.3t":"Agencies that bill hours","problem.3d":"They sand down your message, own nothing, and leave when the retainer ends.",
+      "engine.eyebrow":"The engine","engine.statement":"We install the growth engine your authority deserves.",
+      "engine.intro":"Positioning, narrative, a content-and-funnel system, and distribution — produced at agency quality and machine speed, run on AI behind the scenes.",
+      "engine.note":"Agency-grade delivery. Software-grade margins. A partner on the hook for the result.",
+      "how.eyebrow":"How it works","how.h2":"Mine. Gild. Pull.",
+      "how.1t":"Mine","how.1d":"We extract the raw vein — your expertise, proof, and customer truth — through founder interviews, research, and your own data.",
+      "how.2t":"Gild","how.2d":"We refine it into sharp positioning, narrative, offers, and a content-and-funnel system — agency quality, machine speed.",
+      "how.3t":"Pull","how.3d":"We deploy the engine that magnetizes demand — distribution, capture, conversion — compounding month over month.",
+      "pillars.eyebrow":"What you get","pillars.h2":"Demand that pulls. Authority that sticks.",
+      "pillars.1t":"Magnetism","pillars.1d":"An always-on content and distribution engine that turns your point of view into inbound gravity — demand that pulls instead of chasing.",
+      "pillars.2t":"Authority","pillars.2d":"Positioning and proof, systematized into assets that make you the obvious choice and let you own the category.",
+      "pillars.3t":"Partnership","pillars.3d":"A growth engine you co-own — operating system, dashboards, and a team on the hook for the result, not the hours.",
+      "origin.eyebrow":"The lode","origin.statement":"A lode is a rich vein of gold running through raw rock.",
+      "origin.p1":"Every serious business sits on a lode — a vein of expertise, proof, and point of view buried in the founder's head, scattered docs, and wins nobody packaged.",
+      "origin.p2":"<strong>Gilded</strong> means made golden; refined into something precious. <strong>Lode</strong> is that rich vein — and the root of <em>lodestar</em> and <em>lodestone</em>, the magnet that points the way.",
+      "origin.p3":"We strike the vein, gild it into a market-ready asset, and magnetize it into demand. <strong>Value and magnetism — that's the whole idea.</strong>",
+      "cta.eyebrow":"Strike the vein","cta.h2":"There's gold in your business. Let's mine it.",
+      "cta.lede":"A 20-minute strike session: we find the vein worth mining and show you what the engine would pull.",
+      "cta.btn":"Book a strike session",
+      "foot.rights":"© 2026 GildedLode · AI-first growth engine for B2B",
+      "foot.tag":"Mine the gold. Magnetize the market.",
+      "_title":"GildedLode — AI-first growth engine for B2B",
+      "_desc":"GildedLode is an AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls."
+    },
+    pt:{
+      "skip":"Pular para o conteúdo",
+      "nav.how":"Como funciona","nav.pillars":"O que você ganha","nav.origin":"O veio","nav.cta":"Agendar uma sessão",
+      "hero.kicker":"Motor de crescimento AI-first · B2B",
+      "hero.h1a":"Mine o ouro.","hero.h1b":"Magnetize o mercado.",
+      "hero.lede":"Transformamos a expertise enterrada no seu negócio num mercado que vem até você — posicionamento afiado, um motor de conteúdo e funil, e demanda que compõe.",
+      "hero.cta1":"Agendar uma sessão","hero.cta2":"Ver como funciona",
+      "hero.meta1":"Entrega de agência","hero.meta2":"Margem de software","hero.meta3":"Pele em jogo no resultado",
+      "problem.eyebrow":"O veio que ninguém está minerando",
+      "problem.h2":"Seu melhor pensamento nunca chega ao mercado.",
+      "problem.1t":"Expertise presa","problem.1d":"O insight que faz de você a escolha óbvia está preso na sua cabeça e em decks antigos — invisível pra quem compra.",
+      "problem.2t":"Marketing aleatório","problem.2d":"Conteúdo sem posição e sem composição. Esforço que evapora em vez de empilhar.",
+      "problem.3t":"Agências que cobram hora","problem.3d":"Diluem sua mensagem, não são donas de nada e somem quando o contrato acaba.",
+      "engine.eyebrow":"O motor","engine.statement":"Instalamos o motor de crescimento que a sua autoridade merece.",
+      "engine.intro":"Posicionamento, narrativa, um sistema de conteúdo e funil, e distribuição — produzidos com qualidade de agência e velocidade de máquina, operados por IA nos bastidores.",
+      "engine.note":"Entrega de agência. Margem de software. Um parceiro comprometido com o resultado.",
+      "how.eyebrow":"Como funciona","how.h2":"Minerar. Gildar. Atrair.",
+      "how.1t":"Minerar","how.1d":"Extraímos o veio bruto — sua expertise, suas provas e a verdade do cliente — com entrevistas, pesquisa e os seus próprios dados.",
+      "how.2t":"Gildar","how.2d":"Refinamos em posicionamento afiado, narrativa, ofertas e um sistema de conteúdo e funil — qualidade de agência, velocidade de máquina.",
+      "how.3t":"Atrair","how.3d":"Operamos o motor que magnetiza demanda — distribuição, captura, conversão — compondo mês após mês.",
+      "pillars.eyebrow":"O que você ganha","pillars.h2":"Demanda que atrai. Autoridade que fica.",
+      "pillars.1t":"Magnetismo","pillars.1d":"Um motor de conteúdo e distribuição sempre ligado que transforma seu ponto de vista em gravidade inbound — demanda que atrai em vez de perseguir.",
+      "pillars.2t":"Autoridade","pillars.2d":"Posicionamento e prova, sistematizados em ativos que fazem de você a escolha óbvia e te tornam dono da categoria.",
+      "pillars.3t":"Parceria","pillars.3d":"Um motor de crescimento que é seu também — sistema operacional, dashboards e um time comprometido com o resultado, não com as horas.",
+      "origin.eyebrow":"O veio","origin.statement":"Um lode é um veio rico de ouro atravessando a rocha bruta.",
+      "origin.p1":"Toda empresa séria está sentada sobre um veio — expertise, provas e ponto de vista enterrados na cabeça do fundador, em documentos espalhados e em vitórias que ninguém empacotou.",
+      "origin.p2":"<strong>Gilded</strong> é tornar dourado; refinar em algo precioso. <strong>Lode</strong> é esse veio rico — e a raiz de <em>lodestar</em> e <em>lodestone</em>, a pedra-ímã que aponta o caminho.",
+      "origin.p3":"A gente acha o veio, gilda num ativo pronto pro mercado e magnetiza em demanda. <strong>Valor e magnetismo — é essa a ideia inteira.</strong>",
+      "cta.eyebrow":"Ache o veio","cta.h2":"Existe ouro no seu negócio. Vamos minerar.",
+      "cta.lede":"Uma sessão de 20 minutos: achamos o veio que vale minerar e mostramos o que o motor traria.",
+      "cta.btn":"Agendar uma sessão",
+      "foot.rights":"© 2026 GildedLode · Motor de crescimento AI-first para B2B",
+      "foot.tag":"Mine o ouro. Magnetize o mercado.",
+      "_title":"GildedLode — Motor de crescimento AI-first para B2B",
+      "_desc":"A GildedLode é um motor de crescimento AI-first que minera a expertise enterrada em empresas B2B e a transforma num mercado que atrai."
+    }
+  };
+
+  function getInitialLang(){
+    const q=new URLSearchParams(location.search).get("lang");
+    if(q==="pt"||q==="en") return q;
+    try{const s=localStorage.getItem("gl-lang"); if(s==="pt"||s==="en") return s;}catch(e){}
+    return "en";
+  }
+
+  function applyLang(lang){
+    const d=DICT[lang]||DICT.en;
+    document.documentElement.lang = (lang==="pt")?"pt-BR":"en";
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      const k=el.getAttribute("data-i18n");
+      if(d[k]==null) return;
+      if(d[k].indexOf("<")>-1) el.innerHTML=d[k]; else el.textContent=d[k];
+    });
+    if(d._title) document.title=d._title;
+    const md=document.querySelector('meta[name="description"]'); if(md&&d._desc) md.setAttribute("content",d._desc);
+    document.querySelectorAll(".lang button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang")===lang));
+    });
+    try{localStorage.setItem("gl-lang",lang);}catch(e){}
+    const url=new URL(location.href); url.searchParams.set("lang",lang); history.replaceState(null,"",url);
+  }
+
+  document.querySelectorAll(".lang button").forEach(function(b){
+    b.addEventListener("click",function(){applyLang(b.getAttribute("data-lang"));});
+  });
+  applyLang(getInitialLang());
+
+  // scroll reveal
+  if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    const io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){e.target.classList.add("in"); io.unobserve(e.target);} });
+    },{threshold:.12,rootMargin:"0px 0px -8% 0px"});
+    document.querySelectorAll(".reveal").forEach(function(el,i){
+      el.style.transitionDelay=(Math.min(i,6)*60)+"ms";
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});
+  }
+})();
+</script>
+</body>
+</html>

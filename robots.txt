@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mnattanglobal-hash.github.io/gilded-lode/sitemap.xml
