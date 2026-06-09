@@ -4,8 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>GildedLode — AI-first growth engine for B2B</title>
-<meta name="description" content="GildedLode is an AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls. Agency-grade delivery, software-grade margins." />
+<meta name="description" content="Become the obvious choice in your market. GildedLode turns your expertise into positioning, content, and a funnel that bring qualified buyers to you — month after month." />
 <meta name="theme-color" content="#14140F" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="author" content="GildedLode" />
 <link rel="canonical" href="https://mnattanglobal-hash.github.io/gilded-lode/" />
 <link rel="alternate" hreflang="en" href="https://mnattanglobal-hash.github.io/gilded-lode/?lang=en" />
 <link rel="alternate" hreflang="pt-BR" href="https://mnattanglobal-hash.github.io/gilded-lode/?lang=pt" />
@@ -20,6 +22,8 @@
 <meta property="og:description" content="An AI-first growth engine that turns the expertise buried in your business into a market that pulls." />
 <meta property="og:url" content="https://mnattanglobal-hash.github.io/gilded-lode/" />
 <meta property="og:image" content="https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-og.png" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="pt_BR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="GildedLode — Mine the gold. Magnetize the market." />
 <meta name="twitter:description" content="An AI-first growth engine that turns expertise into demand that pulls." />
@@ -32,13 +36,63 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "GildedLode",
-  "url": "https://mnattanglobal-hash.github.io/gilded-lode/",
-  "logo": "https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-emblem-dark.png",
-  "description": "AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls.",
-  "slogan": "Mine the gold. Magnetize the market.",
-  "sameAs": []
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mnattanglobal-hash.github.io/gilded-lode/#org",
+      "name": "GildedLode",
+      "url": "https://mnattanglobal-hash.github.io/gilded-lode/",
+      "logo": "https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-emblem-dark.png",
+      "description": "AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls.",
+      "slogan": "Mine the gold. Magnetize the market.",
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mnattanglobal-hash.github.io/gilded-lode/#website",
+      "url": "https://mnattanglobal-hash.github.io/gilded-lode/",
+      "name": "GildedLode",
+      "inLanguage": ["en", "pt-BR"],
+      "publisher": { "@id": "https://mnattanglobal-hash.github.io/gilded-lode/#org" }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://mnattanglobal-hash.github.io/gilded-lode/#service",
+      "name": "GildedLode",
+      "url": "https://mnattanglobal-hash.github.io/gilded-lode/",
+      "image": "https://mnattanglobal-hash.github.io/gilded-lode/assets/gildedlode-og.png",
+      "description": "AI-first growth engine for B2B: positioning, content-and-funnel systems, and demand generation, delivered like a premium partner and operated with AI.",
+      "areaServed": "Global",
+      "serviceType": "AI-first B2B growth marketing",
+      "provider": { "@id": "https://mnattanglobal-hash.github.io/gilded-lode/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mnattanglobal-hash.github.io/gilded-lode/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is GildedLode?",
+          "acceptedAnswer": { "@type": "Answer", "text": "GildedLode is an AI-first growth engine for B2B. We turn the expertise buried in your business into positioning, content, and a funnel that bring qualified buyers to you, and keep your pipeline filling month after month." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does GildedLode work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "In three steps: Mine, Gild, Pull. We extract your expertise and proof, refine them into positioning and an always-on content engine, then deploy distribution that compounds demand month over month." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is GildedLode for?",
+          "acceptedAnswer": { "@type": "Answer", "text": "B2B founders, experts, and lean teams who already have authority but no growth machine — and want to own a category instead of running a content treadmill." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does AI-first mean here?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You get the speed and consistency of automation with the judgment of senior strategists. It feels like a premium partner, while the heavy lifting runs on AI behind the scenes, so more gets done, faster, for you." }
+        }
+      ]
+    }
+  ]
 }
 </script>
 
@@ -107,6 +161,15 @@
   .lang button[aria-pressed="true"]{background:var(--champagne);color:var(--black)}
   .nav__cta{display:none}
   @media(min-width:760px){.nav__cta{display:inline-flex}}
+  /* mobile header: keep only brand + language toggle, no crowding */
+  @media(max-width:759px){
+    .nav{height:62px;gap:12px}
+    .nav__links{gap:14px}
+    .nav__links > a{display:none}
+    .brand__word{font-size:20px}
+    .lang button{padding:7px 11px}
+    .wrap{padding:0 20px}
+  }
 
   /* buttons */
   .btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;
@@ -211,6 +274,18 @@
   .cta .lede{margin:20px auto 0;color:var(--muted);max-width:40ch}
   .cta__row{margin-top:36px;display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
 
+  /* faq */
+  .faq{margin-top:40px;border-top:1px solid var(--hair)}
+  .faq__item{border-bottom:1px solid var(--hair);padding:6px 0}
+  .faq__item summary{font-family:var(--serif);font-weight:500;font-size:clamp(18px,2.4vw,22px);
+    padding:20px 40px 20px 0;cursor:pointer;list-style:none;position:relative;color:var(--ink);transition:color .25s var(--ease)}
+  .faq__item summary::-webkit-details-marker{display:none}
+  .faq__item summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);
+    font-family:var(--sans);font-size:24px;color:var(--gold);transition:transform .3s var(--ease)}
+  .faq__item[open] summary::after{content:"–"}
+  .faq__item summary:hover{color:var(--champagne)}
+  .faq__item p{color:var(--muted);font-size:16px;padding:0 40px 22px 0;max-width:60ch}
+
   /* footer */
   footer{border-top:1px solid var(--hair);padding:48px 0 60px;position:relative;z-index:1}
   .foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
@@ -258,15 +333,15 @@
       <div class="reveal">
         <span class="kicker" data-i18n="hero.kicker">AI-first growth engine · B2B</span>
         <h1><span data-i18n="hero.h1a">Mine the gold.</span><br /><span class="gleam" data-i18n="hero.h1b">Magnetize the market.</span></h1>
-        <p class="lede" data-i18n="hero.lede">We turn the expertise buried in your business into a market that comes to you — sharp positioning, a content-and-funnel engine, and demand that compounds.</p>
+        <p class="lede" data-i18n="hero.lede">Become the obvious choice in your market. We turn your expertise into the positioning, content, and funnel that bring qualified buyers to you — and keep bringing them.</p>
         <div class="hero__cta">
           <a href="#contact" class="btn btn--gold" data-i18n="hero.cta1">Book a strike session</a>
           <a href="#how" class="btn btn--ghost" data-i18n="hero.cta2">See how it works</a>
         </div>
         <div class="hero__meta">
-          <span><i class="dot"></i><span data-i18n="hero.meta1">Agency delivery</span></span>
-          <span><i class="dot"></i><span data-i18n="hero.meta2">Software margins</span></span>
-          <span><i class="dot"></i><span data-i18n="hero.meta3">Skin in the result</span></span>
+          <span><i class="dot"></i><span data-i18n="hero.meta1">More qualified demand</span></span>
+          <span><i class="dot"></i><span data-i18n="hero.meta2">You lead the category</span></span>
+          <span><i class="dot"></i><span data-i18n="hero.meta3">We win when you win</span></span>
         </div>
       </div>
       <div class="reveal" aria-hidden="true">
@@ -307,9 +382,9 @@
     <div class="wrap">
       <div class="band reveal">
         <p class="eyebrow" data-i18n="engine.eyebrow">The engine</p>
-        <p class="statement" data-i18n="engine.statement">We install the growth engine your authority deserves.</p>
-        <p class="section__intro" data-i18n="engine.intro">Positioning, narrative, a content-and-funnel system, and distribution — produced at agency quality and machine speed, run on AI behind the scenes.</p>
-        <p class="band__note" data-i18n="engine.note">Agency-grade delivery. Software-grade margins. A partner on the hook for the result.</p>
+        <p class="statement" data-i18n="engine.statement">We build the growth engine your expertise deserves.</p>
+        <p class="section__intro" data-i18n="engine.intro">Positioning, a content engine, and a funnel that work together to turn what you know into a steady flow of buyers who already trust you.</p>
+        <p class="band__note" data-i18n="engine.note">One system, built around your results — not billable hours.</p>
       </div>
     </div>
   </section>
@@ -328,7 +403,7 @@
         <div class="step reveal">
           <div class="step__n">02</div>
           <h3 data-i18n="how.2t">Gild</h3>
-          <p data-i18n="how.2d">We refine it into sharp positioning, narrative, offers, and a content-and-funnel system — agency quality, machine speed.</p>
+          <p data-i18n="how.2d">We refine it into sharp positioning, a clear story, offers people want, and content that does the selling for you.</p>
         </div>
         <div class="step reveal">
           <div class="step__n">03</div>
@@ -360,7 +435,7 @@
         <div class="card reveal">
           <div class="card__k">Au · 03</div>
           <h3 data-i18n="pillars.3t">Partnership</h3>
-          <p data-i18n="pillars.3d">A growth engine you co-own — operating system, dashboards, and a team on the hook for the result, not the hours.</p>
+          <p data-i18n="pillars.3d">A growth engine you own and can see — run by a team measured on your pipeline, not on hours billed.</p>
         </div>
       </div>
     </div>
@@ -382,6 +457,36 @@
       </div>
     </div>
   </section>
+
+  <hr class="vein" />
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="faq.eyebrow">Questions</p>
+      <h2 class="reveal" data-i18n="faq.h2">The short answers.</h2>
+      <div class="faq">
+        <details class="faq__item reveal" open>
+          <summary data-i18n="faq.q1">What is GildedLode?</summary>
+          <p data-i18n="faq.a1">GildedLode is an AI-first growth engine for B2B. We turn the expertise buried in your business into positioning, content, and a funnel that bring qualified buyers to you, and keep your pipeline filling month after month.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q2">How does it work?</summary>
+          <p data-i18n="faq.a2">In three steps — Mine, Gild, Pull. We extract your expertise and proof, refine them into positioning and an always-on content engine, then deploy distribution that compounds demand month over month.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q3">Who is it for?</summary>
+          <p data-i18n="faq.a3">B2B founders, experts, and lean teams who already have authority but no growth machine — and want to own a category instead of running a content treadmill.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q4">What does “AI-first” mean here?</summary>
+          <p data-i18n="faq.a4">You get the speed and consistency of automation with the judgment of senior strategists. It feels like a premium partner, while the heavy lifting runs on AI behind the scenes — so more gets done, faster, for you.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <hr class="vein" />
 
   <!-- CTA -->
   <section id="contact" class="cta">
@@ -415,25 +520,25 @@
       "nav.how":"How it works","nav.pillars":"What you get","nav.origin":"The lode","nav.cta":"Book a strike session",
       "hero.kicker":"AI-first growth engine · B2B",
       "hero.h1a":"Mine the gold.","hero.h1b":"Magnetize the market.",
-      "hero.lede":"We turn the expertise buried in your business into a market that comes to you — sharp positioning, a content-and-funnel engine, and demand that compounds.",
+      "hero.lede":"Become the obvious choice in your market. We turn your expertise into the positioning, content, and funnel that bring qualified buyers to you — and keep bringing them.",
       "hero.cta1":"Book a strike session","hero.cta2":"See how it works",
-      "hero.meta1":"Agency delivery","hero.meta2":"Software margins","hero.meta3":"Skin in the result",
+      "hero.meta1":"More qualified demand","hero.meta2":"You lead the category","hero.meta3":"We win when you win",
       "problem.eyebrow":"The vein no one is mining",
       "problem.h2":"Your best thinking never reaches the market.",
       "problem.1t":"Trapped expertise","problem.1d":"The insight that makes you the obvious choice is stuck in your head and old decks — invisible to buyers.",
       "problem.2t":"Random acts of marketing","problem.2d":"Content with no position and no compounding. Effort that evaporates instead of stacking.",
       "problem.3t":"Agencies that bill hours","problem.3d":"They sand down your message, own nothing, and leave when the retainer ends.",
-      "engine.eyebrow":"The engine","engine.statement":"We install the growth engine your authority deserves.",
-      "engine.intro":"Positioning, narrative, a content-and-funnel system, and distribution — produced at agency quality and machine speed, run on AI behind the scenes.",
-      "engine.note":"Agency-grade delivery. Software-grade margins. A partner on the hook for the result.",
+      "engine.eyebrow":"The engine","engine.statement":"We build the growth engine your expertise deserves.",
+      "engine.intro":"Positioning, a content engine, and a funnel that work together to turn what you know into a steady flow of buyers who already trust you.",
+      "engine.note":"One system, built around your results — not billable hours.",
       "how.eyebrow":"How it works","how.h2":"Mine. Gild. Pull.",
       "how.1t":"Mine","how.1d":"We extract the raw vein — your expertise, proof, and customer truth — through founder interviews, research, and your own data.",
-      "how.2t":"Gild","how.2d":"We refine it into sharp positioning, narrative, offers, and a content-and-funnel system — agency quality, machine speed.",
+      "how.2t":"Gild","how.2d":"We refine it into sharp positioning, a clear story, offers people want, and content that does the selling for you.",
       "how.3t":"Pull","how.3d":"We deploy the engine that magnetizes demand — distribution, capture, conversion — compounding month over month.",
       "pillars.eyebrow":"What you get","pillars.h2":"Demand that pulls. Authority that sticks.",
       "pillars.1t":"Magnetism","pillars.1d":"An always-on content and distribution engine that turns your point of view into inbound gravity — demand that pulls instead of chasing.",
       "pillars.2t":"Authority","pillars.2d":"Positioning and proof, systematized into assets that make you the obvious choice and let you own the category.",
-      "pillars.3t":"Partnership","pillars.3d":"A growth engine you co-own — operating system, dashboards, and a team on the hook for the result, not the hours.",
+      "pillars.3t":"Partnership","pillars.3d":"A growth engine you own and can see — run by a team measured on your pipeline, not on hours billed.",
       "origin.eyebrow":"The lode","origin.statement":"A lode is a rich vein of gold running through raw rock.",
       "origin.p1":"Every serious business sits on a lode — a vein of expertise, proof, and point of view buried in the founder's head, scattered docs, and wins nobody packaged.",
       "origin.p2":"<strong>Gilded</strong> means made golden; refined into something precious. <strong>Lode</strong> is that rich vein — and the root of <em>lodestar</em> and <em>lodestone</em>, the magnet that points the way.",
@@ -441,35 +546,40 @@
       "cta.eyebrow":"Strike the vein","cta.h2":"There's gold in your business. Let's mine it.",
       "cta.lede":"A 20-minute strike session: we find the vein worth mining and show you what the engine would pull.",
       "cta.btn":"Book a strike session",
+      "faq.eyebrow":"Questions","faq.h2":"The short answers.",
+      "faq.q1":"What is GildedLode?","faq.a1":"GildedLode is an AI-first growth engine for B2B. We turn the expertise buried in your business into positioning, content, and a funnel that bring qualified buyers to you, and keep your pipeline filling month after month.",
+      "faq.q2":"How does it work?","faq.a2":"In three steps — Mine, Gild, Pull. We extract your expertise and proof, refine them into positioning and an always-on content engine, then deploy distribution that compounds demand month over month.",
+      "faq.q3":"Who is it for?","faq.a3":"B2B founders, experts, and lean teams who already have authority but no growth machine — and want to own a category instead of running a content treadmill.",
+      "faq.q4":"What does “AI-first” mean here?","faq.a4":"You get the speed and consistency of automation with the judgment of senior strategists. It feels like a premium partner, while the heavy lifting runs on AI behind the scenes — so more gets done, faster, for you.",
       "foot.rights":"© 2026 GildedLode · AI-first growth engine for B2B",
       "foot.tag":"Mine the gold. Magnetize the market.",
       "_title":"GildedLode — AI-first growth engine for B2B",
-      "_desc":"GildedLode is an AI-first growth engine that mines the expertise buried in B2B companies and turns it into a market that pulls."
+      "_desc":"Become the obvious choice in your market. GildedLode turns your expertise into positioning, content, and a funnel that bring qualified buyers to you — month after month."
     },
     pt:{
       "skip":"Pular para o conteúdo",
       "nav.how":"Como funciona","nav.pillars":"O que você ganha","nav.origin":"O veio","nav.cta":"Agendar uma sessão",
       "hero.kicker":"Motor de crescimento AI-first · B2B",
       "hero.h1a":"Mine o ouro.","hero.h1b":"Magnetize o mercado.",
-      "hero.lede":"Transformamos a expertise enterrada no seu negócio num mercado que vem até você — posicionamento afiado, um motor de conteúdo e funil, e demanda que compõe.",
+      "hero.lede":"Seja a escolha óbvia no seu mercado. Transformamos sua expertise no posicionamento, no conteúdo e no funil que trazem compradores qualificados até você — e seguem trazendo.",
       "hero.cta1":"Agendar uma sessão","hero.cta2":"Ver como funciona",
-      "hero.meta1":"Entrega de agência","hero.meta2":"Margem de software","hero.meta3":"Pele em jogo no resultado",
+      "hero.meta1":"Mais demanda qualificada","hero.meta2":"Você lidera a categoria","hero.meta3":"Só ganhamos se você ganhar",
       "problem.eyebrow":"O veio que ninguém está minerando",
       "problem.h2":"Seu melhor pensamento nunca chega ao mercado.",
       "problem.1t":"Expertise presa","problem.1d":"O insight que faz de você a escolha óbvia está preso na sua cabeça e em decks antigos — invisível pra quem compra.",
       "problem.2t":"Marketing aleatório","problem.2d":"Conteúdo sem posição e sem composição. Esforço que evapora em vez de empilhar.",
       "problem.3t":"Agências que cobram hora","problem.3d":"Diluem sua mensagem, não são donas de nada e somem quando o contrato acaba.",
-      "engine.eyebrow":"O motor","engine.statement":"Instalamos o motor de crescimento que a sua autoridade merece.",
-      "engine.intro":"Posicionamento, narrativa, um sistema de conteúdo e funil, e distribuição — produzidos com qualidade de agência e velocidade de máquina, operados por IA nos bastidores.",
-      "engine.note":"Entrega de agência. Margem de software. Um parceiro comprometido com o resultado.",
+      "engine.eyebrow":"O motor","engine.statement":"Construímos o motor de crescimento que a sua expertise merece.",
+      "engine.intro":"Posicionamento, um motor de conteúdo e um funil que trabalham juntos pra transformar o que você sabe num fluxo constante de compradores que já confiam em você.",
+      "engine.note":"Um sistema só, construído em torno dos seus resultados — não de horas faturadas.",
       "how.eyebrow":"Como funciona","how.h2":"Minerar. Gildar. Atrair.",
       "how.1t":"Minerar","how.1d":"Extraímos o veio bruto — sua expertise, suas provas e a verdade do cliente — com entrevistas, pesquisa e os seus próprios dados.",
-      "how.2t":"Gildar","how.2d":"Refinamos em posicionamento afiado, narrativa, ofertas e um sistema de conteúdo e funil — qualidade de agência, velocidade de máquina.",
+      "how.2t":"Gildar","how.2d":"Refinamos em posicionamento afiado, uma história clara, ofertas que as pessoas querem e conteúdo que vende por você.",
       "how.3t":"Atrair","how.3d":"Operamos o motor que magnetiza demanda — distribuição, captura, conversão — compondo mês após mês.",
       "pillars.eyebrow":"O que você ganha","pillars.h2":"Demanda que atrai. Autoridade que fica.",
       "pillars.1t":"Magnetismo","pillars.1d":"Um motor de conteúdo e distribuição sempre ligado que transforma seu ponto de vista em gravidade inbound — demanda que atrai em vez de perseguir.",
       "pillars.2t":"Autoridade","pillars.2d":"Posicionamento e prova, sistematizados em ativos que fazem de você a escolha óbvia e te tornam dono da categoria.",
-      "pillars.3t":"Parceria","pillars.3d":"Um motor de crescimento que é seu também — sistema operacional, dashboards e um time comprometido com o resultado, não com as horas.",
+      "pillars.3t":"Parceria","pillars.3d":"Um motor de crescimento que é seu e que você enxerga — tocado por um time medido pelo seu pipeline, não por horas faturadas.",
       "origin.eyebrow":"O veio","origin.statement":"Um lode é um veio rico de ouro atravessando a rocha bruta.",
       "origin.p1":"Toda empresa séria está sentada sobre um veio — expertise, provas e ponto de vista enterrados na cabeça do fundador, em documentos espalhados e em vitórias que ninguém empacotou.",
       "origin.p2":"<strong>Gilded</strong> é tornar dourado; refinar em algo precioso. <strong>Lode</strong> é esse veio rico — e a raiz de <em>lodestar</em> e <em>lodestone</em>, a pedra-ímã que aponta o caminho.",
@@ -477,6 +587,11 @@
       "cta.eyebrow":"Ache o veio","cta.h2":"Existe ouro no seu negócio. Vamos minerar.",
       "cta.lede":"Uma sessão de 20 minutos: achamos o veio que vale minerar e mostramos o que o motor traria.",
       "cta.btn":"Agendar uma sessão",
+      "faq.eyebrow":"Perguntas","faq.h2":"As respostas curtas.",
+      "faq.q1":"O que é a GildedLode?","faq.a1":"A GildedLode é um motor de crescimento AI-first para B2B. Transformamos a expertise enterrada no seu negócio em posicionamento, conteúdo e um funil que trazem compradores qualificados até você, e mantêm seu pipeline cheio mês após mês.",
+      "faq.q2":"Como funciona?","faq.a2":"Em três passos: Minerar, Gildar, Atrair. Extraímos sua expertise e suas provas, refinamos em posicionamento e num motor de conteúdo sempre ligado, e ativamos distribuição que compõe demanda mês após mês.",
+      "faq.q3":"Pra quem é?","faq.a3":"Fundadores, experts e times enxutos B2B que já têm autoridade mas não têm máquina de crescimento — e querem ser donos de uma categoria em vez de correr na esteira de conteúdo.",
+      "faq.q4":"O que significa “AI-first” aqui?","faq.a4":"Você ganha a velocidade e a consistência da automação com o julgamento de estrategistas sêniores. Parece um parceiro premium, enquanto o trabalho pesado roda em IA nos bastidores — então mais coisa sai, mais rápido, pra você.",
       "foot.rights":"© 2026 GildedLode · Motor de crescimento AI-first para B2B",
       "foot.tag":"Mine o ouro. Magnetize o mercado.",
       "_title":"GildedLode — Motor de crescimento AI-first para B2B",
